@@ -36,14 +36,16 @@ VERSIONING.md for how versions are numbered and tagged.
 7. [Disputes and Exit](rules/07-disputes-and-exit.md)
 8. [Security](rules/08-security.md)
 
-## The site
+## Where it is published
 
-The published site is generated from the Markdown in this
-repository, which is the single source of truth. The generator
-is `tools/build-site.mjs`; the generated HTML is committed with
-the sources, and Cloudflare Pages serves the repository root.
-If the site and this repository ever disagree, this repository
-governs.
+The rulebook is published as a section of Arcturus, at
+https://arcturus.axiovexsystems.com/rulebook/. The section is
+generated from the Markdown in this repository, which is the
+single source of truth: the generator is `tools/build-site.mjs`,
+its output lands in `build/rulebook/`, and those files are
+copied unchanged into the Arcturus app and served from there.
+If the served section and this repository ever disagree, this
+repository governs.
 
 ## Operator
 
