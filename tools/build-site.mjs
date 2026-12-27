@@ -6,7 +6,7 @@ import { dirname } from 'node:path';
 
 const VERSION = 'Version 1 (in preparation)';
 const DATE_LINE = 'December 27, 2026';
-const SITE_URL = 'https://rulebook.axiovexsystems.com';
+const SITE_URL = 'https://arcturus-x.axiovexsystems.com';
 
 function esc(s) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -124,7 +124,7 @@ function page({ title, description, body, prefix }) {
 <body>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="${prefix}index.html">[[NETWORK_NAME]] Rulebook</a>
+    <a class="brand" href="${prefix}index.html">Arcturus-X Rulebook</a>
     <span class="version">${VERSION}</span>
   </div>
 </header>
@@ -143,7 +143,7 @@ ${body}
 </div>
 <footer class="site-footer">
   <div class="wrap">
-    <p>[[NETWORK_NAME]] Rulebook, ${VERSION}. Operated by Axiovex Systems, LLC. Participation is by agreement and invite-only.</p>
+    <p>Arcturus-X Rulebook, ${VERSION}. Operated by Axiovex Systems, LLC. Participation is by agreement and invite-only.</p>
   </div>
 </footer>
 </body>
@@ -162,7 +162,7 @@ const readme = readFileSync('README.md', 'utf8');
 const readmeBody = render(readme);
 const indexBody = `<p class="status-line"><strong>${VERSION}</strong> &middot; ${DATE_LINE} &middot; No version has been released yet.</p>\n` + readmeBody;
 write('index.html', page({
-  title: '[[NETWORK_NAME]] Rulebook',
+  title: 'Arcturus-X Rulebook',
   description: 'The official rulebook of the dataspace network operated by Axiovex Systems, LLC. Participation is by agreement and invite-only.',
   body: indexBody,
   prefix: '',
@@ -170,8 +170,8 @@ write('index.html', page({
 
 for (const p of parts) {
   write(`rules/${p.slug}.html`, page({
-    title: `${p.title} | [[NETWORK_NAME]] Rulebook`,
-    description: `${p.title} of the [[NETWORK_NAME]] Rulebook, ${VERSION}.`,
+    title: `${p.title} | Arcturus-X Rulebook`,
+    description: `${p.title} of the Arcturus-X Rulebook, ${VERSION}.`,
     body: render(p.md),
     prefix: '../',
   }));
@@ -184,8 +184,8 @@ for (const [src, out, label] of [
 ]) {
   const md = readFileSync(src, 'utf8');
   write(out, page({
-    title: `${label} | [[NETWORK_NAME]] Rulebook`,
-    description: `${label} of the [[NETWORK_NAME]] Rulebook, ${VERSION}.`,
+    title: `${label} | Arcturus-X Rulebook`,
+    description: `${label} of the Arcturus-X Rulebook, ${VERSION}.`,
     body: render(md),
     prefix: '',
   }));

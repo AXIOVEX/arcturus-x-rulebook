@@ -1,8 +1,9 @@
-# The [[NETWORK_NAME]] Rulebook
+# The Arcturus-X Rulebook
 
 This repository is the official document of record for the
-[[NETWORK_NAME]] Rulebook: the complete set of rules for the
-dataspace network operated by Axiovex Systems, LLC.
+Arcturus-X Rulebook: the complete set of rules for the
+Arcturus-X dataspace network. Arcturus-X is operated by
+Axiovex Systems, LLC.
 
 The network runs on Eclipse Tractus-X open source technology.
 Axiovex Systems, LLC operates the network and is its certifier:
