@@ -38,7 +38,26 @@
   <main>
 <h1>Part 4: Technical Conformance for Connectors</h1>
 <p>Part of the Arcturus-X Rulebook, Version 1 (in preparation).</p>
-<p>Status: in preparation. The rules for this part are being drafted and will be published here when the first version of the rulebook is released.</p>
+<p>Status: Version 1 is in preparation and has not been released. No rule in this rulebook is in force for any participant until the owner of Axiovex Systems, LLC releases a version of the rulebook and the participant signs a participation agreement under that released version.</p>
+<p>Arcturus-X runs on Eclipse Tractus-X open source technology, operated by Axiovex Systems, LLC. A participant exchanges through a connector running that technology, by one of the two doors below.</p>
+<h2>The two doors</h2>
+<p>A participant connects in one of two ways:</p>
+<ul><li>Self-hosted: through its own connector on its own</li></ul>
+<p>infrastructure, under its own identity.</p>
+<ul><li>Hosted: through a hosted connector the operator runs for it</li></ul>
+<p>as its own isolated instance, under the participant's own identity, with its own wallet, database, and vault scope.</p>
+<p>Operation of a hosted connector gives the operator no usage right in the participant's data, beyond what operating that connector requires. Every operator act on a hosted connector is written to the participant's own stream in the chained logs (Part 5).</p>
+<h2>Refusal at the protocol layer</h2>
+<p>A connector presenting a suspended or revoked credential cannot negotiate. Suspension and revocation are stated in Part 2; their effect lands here, at the protocol layer, before any exchange begins. A departed participant's connector can no longer negotiate.</p>
+<h2>How conformance is judged on this network</h2>
+<p>The certifier on Arcturus-X is Axiovex Systems, LLC, stated plainly wherever the network is named. Conformance of a connector and an identity to this framework is judged by the framework's own checks, administered by the operator in that certifier role. No Catena-X conformity assessment applies on this network, and no credential on this network asserts one.</p>
+<h2>Open points</h2>
+<ul><li>Connector versions. The framework sets a version floor for</li></ul>
+<p>the connector technology, not a pin. The recorded upgrade discipline, which re-checks the release train at each framework amendment and before each admission wave, comes with the production hosting build and is not yet written. This part states the floor rule; the discipline itself is an open point.</p>
+<ul><li>Production endpoints. Publicly reachable connector</li></ul>
+<p>endpoints with certificates fit for live exchange are part of the production hosting build, which is not yet built (Part 1). The connector endpoints standing today belong to the demonstration network.</p>
+<ul><li>Hosted door obligations. The hosted connector's isolation</li></ul>
+<p>and the operator's duties are defined above. Whether operating hosted connectors for real organizations raises insurance or liability positions the participation agreement must carry is an open question, reserved to the counsel review named in Part 1.</p>
   </main>
 </div>
 <footer>
